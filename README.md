@@ -1,4 +1,4 @@
-# 🎬 VibeWatch
+# 🎬 WatchVibe
 
 **AI-powered personalized movie recommendations based on your mood and taste.**
 
